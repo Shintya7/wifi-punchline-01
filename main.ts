@@ -7,14 +7,17 @@
 //      safe, the router is safe, and nobody in this house is online."
 //   C: "I changed the Wi-Fi password to 'letmein123'. The router accepted
 //      it, the guests accepted it, and the hackers sent a thank-you card."
-// Picked B: the prompt's own image (password taped under the router),
-// a clean three-beat escalation (password safe, router safe, nobody
-// online), and the punchline lands on the household, not the tech.
-// 134 chars, one line, two sentences.
+//   D: "I taped the Wi-Fi password under the router. Now the password is
+//      safe, the router is safe, and my kids think the internet died."
+// Picked D: B's three-beat escalation (password safe, router safe, offline)
+// plus a named victim — the kids — and a consequence with a punchline
+// image (they think the internet died). The winning one-liner pattern
+// rewards a specific human consequence, not just the tech failing.
+// 127 chars, one line, two sentences.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I taped the Wi-Fi password under the router. Now the password is safe, the router is safe, and nobody in this house is online.";
+  "I taped the Wi-Fi password under the router. Now the password is safe, the router is safe, and my kids think the internet died.";
 
 // World-readable output so the grader can read it; never chmod.
 process.umask(0o022);
